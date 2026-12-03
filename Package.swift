@@ -14,7 +14,7 @@ let package = Package(
         )
     ],
     targets: [
-        // The SDK is distributed pre-built; the same xcframework is vendored by the podspec
+        // The SDK is distributed pre-built
         .binaryTarget(
             name: "fanmeter_sdk_ios",
             path: "fanmeter_sdk_ios.xcframework"
