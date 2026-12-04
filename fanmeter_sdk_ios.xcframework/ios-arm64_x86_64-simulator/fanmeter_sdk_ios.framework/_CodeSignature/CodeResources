@@ -6,7 +6,7 @@
 	<dict>
 		<key>Headers/fanmeter_sdk_ios-Swift.h</key>
 		<data>
-		irGYkoqwrAcpbQ1PeqmJdNT2wUQ=
+		Eb9luxwx1VYrQbawNoUZg5rrcoc=
 		</data>
 		<key>Headers/fanmeter_sdk_ios.h</key>
 		<data>
@@ -14,7 +14,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		9MX0oQr76frRYR03Me0EpVzW6w0=
+		lKHHWqlCS0QNCqPcPRl+0oK6kvY=
 		</data>
 		<key>Modules/fanmeter_sdk_ios.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -22,19 +22,19 @@
 		</data>
 		<key>Modules/fanmeter_sdk_ios.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		71mvt/STPG4BI8lYRbRzxT8kkuk=
+		/LL/CiAcSMyeTO4QxAktRmCp+Ww=
 		</data>
 		<key>Modules/fanmeter_sdk_ios.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		PQjzTKHD6wLz/QKODnOZCujHiBQ=
+		IHUEytj7Po6y4zNWazgKLGzucC0=
 		</data>
 		<key>Modules/fanmeter_sdk_ios.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		71mvt/STPG4BI8lYRbRzxT8kkuk=
+		/LL/CiAcSMyeTO4QxAktRmCp+Ww=
 		</data>
 		<key>Modules/fanmeter_sdk_ios.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		3ryVxSp5oi4DOVdcjEUh9XxZ99Y=
+		Zla+DfwPxdtvinY81EUU834kybI=
 		</data>
 		<key>Modules/fanmeter_sdk_ios.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -42,19 +42,19 @@
 		</data>
 		<key>Modules/fanmeter_sdk_ios.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		ymwA2YybQlfhjnXxQebkbgDt+bY=
+		/3SOyBJ9pTPqLYc4mDfj2mAFOFs=
 		</data>
 		<key>Modules/fanmeter_sdk_ios.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		2mQxCnUnUMFSo2dyWbbYuGf608E=
+		KSulMvBKqTOnRQxQYeVR7jE7kzE=
 		</data>
 		<key>Modules/fanmeter_sdk_ios.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		ymwA2YybQlfhjnXxQebkbgDt+bY=
+		/3SOyBJ9pTPqLYc4mDfj2mAFOFs=
 		</data>
 		<key>Modules/fanmeter_sdk_ios.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		+6/fscsEB9ELnYoy7wpVvQuEzVE=
+		voIiNfiyQeeblYhSjAXLI7QOYEs=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -103,7 +103,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			wK3P3/LJ8i5zEL8iSTl5+dV+/eSDNlzMlo77bpr1BUA=
+			tKxV0famnd8QZKTKTe9+3kwELd5I+XNcnef4nrrw95s=
 			</data>
 		</dict>
 		<key>Headers/fanmeter_sdk_ios.h</key>
@@ -124,28 +124,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			G/tSEde5gW+HuyvRwXzoO3eksjdvXUGkG9LMxYHldMw=
+			52wlyZq7mdFgL48W5Ad94CffbwKw/Svu0xfWzUalxHI=
 			</data>
 		</dict>
 		<key>Modules/fanmeter_sdk_ios.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			NlKtFYGiZc2bxbWhTN4YE535tzRntc84ZfAO0OOpCac=
+			eqxUG7p+E3uV/hdGHV8r6FAaiXK+FWVefuilYNsnPOA=
 			</data>
 		</dict>
 		<key>Modules/fanmeter_sdk_ios.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			G/tSEde5gW+HuyvRwXzoO3eksjdvXUGkG9LMxYHldMw=
+			52wlyZq7mdFgL48W5Ad94CffbwKw/Svu0xfWzUalxHI=
 			</data>
 		</dict>
 		<key>Modules/fanmeter_sdk_ios.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			V/LMbCox0ylBKarWYoLzaQKy6IPY/b0E10Cf8V1Kko0=
+			5i6+A7iO38FUGhJan0KtCEzsMZDcEnrWwX6nPvzJVmo=
 			</data>
 		</dict>
 		<key>Modules/fanmeter_sdk_ios.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
@@ -159,28 +159,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			AVw8VTRwTm+7m8GIOSxdLRsWu+TFkqb0rpTrJ1NKBOQ=
+			O4msPk2uJFaLwNby2vzD4SY07T1tc1etEtfDpvoEebY=
 			</data>
 		</dict>
 		<key>Modules/fanmeter_sdk_ios.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			t7pVpx82i/MCBzDiEKCI7l8fWLu1mX6RNnPukUeT2Ug=
+			/NVrU+fl56/mD0npliYGh44dbLu4N2mcTgf3gApMfSA=
 			</data>
 		</dict>
 		<key>Modules/fanmeter_sdk_ios.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			AVw8VTRwTm+7m8GIOSxdLRsWu+TFkqb0rpTrJ1NKBOQ=
+			O4msPk2uJFaLwNby2vzD4SY07T1tc1etEtfDpvoEebY=
 			</data>
 		</dict>
 		<key>Modules/fanmeter_sdk_ios.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			IhL64SzwfAOYh3FekjY2NZoYQ755vFpiHqiWGCqzr4o=
+			P4oNBJ7gsZcEjp+9yb2L6Y+4IllUL0jIHx99wze0v54=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
