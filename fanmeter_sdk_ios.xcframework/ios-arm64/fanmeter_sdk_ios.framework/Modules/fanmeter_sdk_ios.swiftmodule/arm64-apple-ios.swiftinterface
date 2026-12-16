@@ -15,6 +15,7 @@ import WebKit
 import _Concurrency
 import _StringProcessing
 import _SwiftConcurrencyShims
+import _WebKit_SwiftUI
 @_exported import fanmeter_sdk_ios
 import os
 @_hasMissingDesignatedInitializers public class EntryPoint {
@@ -46,13 +47,32 @@ import os
   @objc @_Concurrency::MainActor @preconcurrency public static func configure(_ configuration: WebKit::WKWebViewConfiguration)
   @discardableResult
   @objc @_Concurrency::MainActor @preconcurrency public static func attach(to webView: WebKit::WKWebView, onClose: (() -> Swift::Void)? = nil) -> fanmeter_sdk_ios::FanmeterWebInterface
+  @_Concurrency::MainActor @preconcurrency public static func loadFanzone(in webView: WebKit::WKWebView, configuration: fanmeter_sdk_ios::FanzoneConfiguration = FanzoneConfiguration(), onError: ((Swift::Int) -> Swift::Void)? = nil)
   @_Concurrency::MainActor @preconcurrency @objc public func userContentController(_ userContentController: WebKit::WKUserContentController, didReceive message: WebKit::WKScriptMessage)
   @_Concurrency::MainActor @preconcurrency @objc override dynamic public init()
+}
+public struct FanzoneConfiguration {
+  public var language: Swift::String?
+  public var companyTeamId: Swift::Int?
+  public var eventId: Swift::Int?
+  public init(language: Swift::String? = nil, companyTeamId: Swift::Int? = nil, eventId: Swift::Int? = nil)
 }
 @objc @_inheritsConvenienceInitializers @_Concurrency::MainActor @preconcurrency open class FanmeterWebUIDelegate : ObjectiveC::NSObject, WebKit::WKUIDelegate {
   @_Concurrency::MainActor @preconcurrency @objc public func webView(_ webView: WebKit::WKWebView, requestMediaCapturePermissionFor origin: WebKit::WKSecurityOrigin, initiatedByFrame frame: WebKit::WKFrameInfo, type: WebKit::WKMediaCaptureType, decisionHandler: @escaping (WebKit::WKPermissionDecision) -> Swift::Void)
   @_Concurrency::MainActor @preconcurrency @objc override dynamic public init()
   @objc deinit
+}
+@_Concurrency::MainActor @preconcurrency public struct FanzoneView : SwiftUI::UIViewRepresentable {
+  @_Concurrency::MainActor @preconcurrency public init(configuration: fanmeter_sdk_ios::FanzoneConfiguration = FanzoneConfiguration(), onClose: @escaping () -> Swift::Void, onError: ((Swift::Int) -> Swift::Void)? = nil)
+  @_Concurrency::MainActor @preconcurrency public func makeCoordinator() -> fanmeter_sdk_ios::FanzoneView.fanmeter_sdk_ios::Coordinator
+  @_Concurrency::MainActor @preconcurrency public func makeUIView(context: fanmeter_sdk_ios::FanzoneView.SwiftUI::Context) -> WebKit::WKWebView
+  @_Concurrency::MainActor @preconcurrency public func updateUIView(_ uiView: WebKit::WKWebView, context: fanmeter_sdk_ios::FanzoneView.SwiftUI::Context)
+  @objc @_hasMissingDesignatedInitializers @_Concurrency::MainActor @preconcurrency public class Coordinator : ObjectiveC::NSObject, WebKit::WKNavigationDelegate {
+    @_Concurrency::MainActor @preconcurrency @objc public func webViewWebContentProcessDidTerminate(_ webView: WebKit::WKWebView)
+    @objc deinit
+  }
+  public typealias Body = Swift::Never
+  public typealias UIViewType = WebKit::WKWebView
 }
 @objc @_inheritsConvenienceInitializers public class SensorFeedHandler : ObjectiveC::NSObject, CoreLocation::CLLocationManagerDelegate {
   public static var shared: fanmeter_sdk_ios::SensorFeedHandler
@@ -65,3 +85,5 @@ import os
 }
 extension fanmeter_sdk_ios::FanmeterWebInterface : Swift::Sendable {}
 extension fanmeter_sdk_ios::FanmeterWebUIDelegate : Swift::Sendable {}
+extension fanmeter_sdk_ios::FanzoneView : Swift::Sendable {}
+extension fanmeter_sdk_ios::FanzoneView.fanmeter_sdk_ios::Coordinator : Swift::Sendable {}

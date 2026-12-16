@@ -9,7 +9,7 @@ https://github.com/pluggableai/fanmeter-sdk-ios-pod
 Or in `Package.swift`:
 
 ```
-.package(url: "https://github.com/pluggableai/fanmeter-sdk-ios-pod", from: "5.1.2")
+.package(url: "https://github.com/pluggableai/fanmeter-sdk-ios-pod", from: "5.2.0")
 ```
 
 **Note:** CocoaPods is no longer supported. CocoaPods trunk stopped accepting new versions, so 5.0.1 is the last version available through CocoaPods. Use Swift Package Manager for 5.1.0 and later.

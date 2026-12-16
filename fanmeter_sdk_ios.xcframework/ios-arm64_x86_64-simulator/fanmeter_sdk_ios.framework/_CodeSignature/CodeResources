@@ -14,7 +14,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		bSeRin7UJWCFE1O5sRybXTZC2b4=
+		+Ku26z10qK74KEm74wXieme/eJw=
 		</data>
 		<key>Modules/fanmeter_sdk_ios.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -22,19 +22,19 @@
 		</data>
 		<key>Modules/fanmeter_sdk_ios.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		/LL/CiAcSMyeTO4QxAktRmCp+Ww=
+		/Xd9uEmNv+GVGG8DPjqu30NAIkg=
 		</data>
 		<key>Modules/fanmeter_sdk_ios.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		IHUEytj7Po6y4zNWazgKLGzucC0=
+		iMvw8ep0DBK3RoCq9yAzWNpMM4c=
 		</data>
 		<key>Modules/fanmeter_sdk_ios.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		/LL/CiAcSMyeTO4QxAktRmCp+Ww=
+		/Xd9uEmNv+GVGG8DPjqu30NAIkg=
 		</data>
 		<key>Modules/fanmeter_sdk_ios.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		Zla+DfwPxdtvinY81EUU834kybI=
+		hEiuCtgRcXnGfXmKK3qbKqFJ+Zw=
 		</data>
 		<key>Modules/fanmeter_sdk_ios.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -42,19 +42,19 @@
 		</data>
 		<key>Modules/fanmeter_sdk_ios.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		/3SOyBJ9pTPqLYc4mDfj2mAFOFs=
+		VaGQur7ggDYhYcrMYykeOM9B9Ro=
 		</data>
 		<key>Modules/fanmeter_sdk_ios.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		KSulMvBKqTOnRQxQYeVR7jE7kzE=
+		RHE4inqCUUKkbtD68bPboj9/dH0=
 		</data>
 		<key>Modules/fanmeter_sdk_ios.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		/3SOyBJ9pTPqLYc4mDfj2mAFOFs=
+		VaGQur7ggDYhYcrMYykeOM9B9Ro=
 		</data>
 		<key>Modules/fanmeter_sdk_ios.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		voIiNfiyQeeblYhSjAXLI7QOYEs=
+		xTECB3SiCwGiH9ncpk41ae7Sf1M=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -124,28 +124,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			52wlyZq7mdFgL48W5Ad94CffbwKw/Svu0xfWzUalxHI=
+			ZmV5WeXjYfE4TP1LoHUB+NlQL3ul74OTjDZQ8Pl/134=
 			</data>
 		</dict>
 		<key>Modules/fanmeter_sdk_ios.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			eqxUG7p+E3uV/hdGHV8r6FAaiXK+FWVefuilYNsnPOA=
+			RNXW+6NyOTkqnzS9hlLlngAMHcRs1BAh0xr/pMnbrGQ=
 			</data>
 		</dict>
 		<key>Modules/fanmeter_sdk_ios.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			52wlyZq7mdFgL48W5Ad94CffbwKw/Svu0xfWzUalxHI=
+			ZmV5WeXjYfE4TP1LoHUB+NlQL3ul74OTjDZQ8Pl/134=
 			</data>
 		</dict>
 		<key>Modules/fanmeter_sdk_ios.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			5i6+A7iO38FUGhJan0KtCEzsMZDcEnrWwX6nPvzJVmo=
+			CT790Bv+zpiJFdkgmPPnp8Mb1jU9eOY/OKrkuMBv8VU=
 			</data>
 		</dict>
 		<key>Modules/fanmeter_sdk_ios.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
@@ -159,28 +159,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			O4msPk2uJFaLwNby2vzD4SY07T1tc1etEtfDpvoEebY=
+			FtxfF9g5Ih5PhK3quFfu0kWYzJBUvQ2FE2He9eT8ZKM=
 			</data>
 		</dict>
 		<key>Modules/fanmeter_sdk_ios.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			/NVrU+fl56/mD0npliYGh44dbLu4N2mcTgf3gApMfSA=
+			XTQza6XvFiEv1xrXqwCDJogPWsH2H/V8KN3Fs+Sz5xA=
 			</data>
 		</dict>
 		<key>Modules/fanmeter_sdk_ios.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			O4msPk2uJFaLwNby2vzD4SY07T1tc1etEtfDpvoEebY=
+			FtxfF9g5Ih5PhK3quFfu0kWYzJBUvQ2FE2He9eT8ZKM=
 			</data>
 		</dict>
 		<key>Modules/fanmeter_sdk_ios.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			P4oNBJ7gsZcEjp+9yb2L6Y+4IllUL0jIHx99wze0v54=
+			v0Tr47bOD4CIy7lu57T0bcEVzHqofsnhvYFhAnVq8QQ=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
